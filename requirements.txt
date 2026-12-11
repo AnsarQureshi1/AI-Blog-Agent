@@ -1,0 +1,15 @@
+# Core
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+
+# LangGraph / LangChain
+langgraph
+langchain-core
+langchain-ollama
+langchain-community
+
+# Optional integrations
+google-genai   # image generation (GOOGLE_API_KEY)
+tavily-python  # web research (TAVILY_API_KEY)
